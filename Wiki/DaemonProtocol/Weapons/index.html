@@ -282,13 +282,57 @@
 
                 Proficiency is tracked by weapon family, allowing characters to improve their familiarity with particular styles of combat.
 
-                Experience is earned through successful attacks:
+                Experience is earned through weapon usage in combat:
+                - Melee Hit on at least 1 target = 1 EXP per AP Spent per attack.
+				- Ranged Hit on at least 1 target/Reload = 1 EXP per AP Spent per attack/reload
+				- Catalyst when hitting at least 1 hostile = 1 EXP per AP Spent per attack.
 
-                - Hit: 1 EXP
-                - Critical Hit: 5 EXP
-                - Kill: 10 EXP
+				Bonus EXP:
+                - Critical Hit = 5 EXP
+                - Kill = 10 EXP
+                 <div class="TableEntry">
+                    <table class="Table">
+                        <thead>
+                            <tr>
+                                <th>Weapon Family Level</th>
+                                <th>EXP Required</th>
+                            </tr>
+                        </thead>
 
-                Each weapon family has its own proficiency progression and rewards, which are explained in their respective sections.</div>
+                        <tbody>
+							<tr>
+                                <td>0</td>
+                                <td>0</td>
+                            </tr>
+
+                            <tr>
+                                <td>0</td>
+                                <td>500</td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>2000</td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>4500</td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>8000</td>
+                            </tr>
+
+                            <tr>
+                                <td>1</td>
+                                <td>12500</td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div></div>
 
                 <div class = Title1>Weapon Upgrades</div>
                 <div class = Words>Weapons can also be upgraded to improve their base damage.
@@ -321,7 +365,7 @@
                 <div class="WeaponCard" onclick="FlipCard(this)">
 
                 <div class="CardFront">
-                    <div class="WeaponCardBackground"></div>
+                    
                     <div class="WeaponName">---</div>
                     <div class="WeaponDamageType">---</div>
                     
@@ -347,7 +391,7 @@
                 </div>
 
                 <div class="CardBack" style="display: none;">
-                    <div class="WeaponCardBackground"></div>
+                    
                     <div class="Weapon0Damage">00 - 000</div>
                     <div class="Weapon1Damage">00 - 000</div>
                     <div class="Weapon2Damage">00 - 000</div>
@@ -375,9 +419,10 @@
                 <div class = CardContainer>
                     <div class="WeaponCard" onclick="FlipCard(this)">
                         <div class="CardFront">
-                            <div class="WeaponCardBackground"></div>
+                            
                             <div class="WeaponName">Arming Sword</div>
                             <div class="WeaponDamageType">Slashing</div>
+							<div class="WeaponBonus">N/A</div>
                             
                             <div class="WeaponAP">16</div>
                             <div class="WeaponSpeed">+0</div>
@@ -400,7 +445,7 @@
                         </div>
 
                         <div class="CardBack" style="display: none;">
-                            <div class="WeaponCardBackground"></div>
+                            
                             <div class="Weapon0Damage">70 - 100</div>
                             <div class="Weapon1Damage">81 - 115</div>
                             <div class="Weapon2Damage">93 - 132</div>
@@ -413,9 +458,10 @@
 
 				    <div class="WeaponCard" onclick="FlipCard(this)">
     					<div class="CardFront">
-						    <div class="WeaponCardBackground"></div>
+						    
 						    <div class="WeaponName">Short Sword</div>
 						    <div class="WeaponDamageType">Slashing</div>
+							<div class="WeaponBonus">N/A</div>
 
 						    <div class="WeaponAP">16</div>
 						    <div class="WeaponSpeed">+15</div>
@@ -438,7 +484,7 @@
 					    </div>
 
 					    <div class="CardBack" style="display: none;">
-    						<div class="WeaponCardBackground"></div>
+    						
 						    <div class="Weapon0Damage">60 - 85</div>
 						    <div class="Weapon1Damage">69 - 98</div>
 						    <div class="Weapon2Damage">79 - 113</div>
@@ -452,9 +498,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Rapier</div>
 							<div class="WeaponDamageType">Piercing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">15</div>
 							<div class="WeaponSpeed">+30</div>
@@ -477,7 +524,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">55 - 75</div>
 							<div class="Weapon1Damage">63 - 86</div>
 							<div class="Weapon2Damage">72 - 99</div>
@@ -491,9 +538,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Hand Axe</div>
 							<div class="WeaponDamageType">Slashing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">18</div>
 							<div class="WeaponSpeed">-15</div>
@@ -516,7 +564,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">90 - 110</div>
 							<div class="Weapon1Damage">104 - 127</div>
 							<div class="Weapon2Damage">120 - 146</div>
@@ -530,9 +578,10 @@
                     
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Warhammer</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">20</div>
 							<div class="WeaponSpeed">-30</div>
@@ -555,7 +604,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">100 - 150</div>
 							<div class="Weapon1Damage">115 - 173</div>
 							<div class="Weapon2Damage">132 - 199</div>
@@ -588,11 +637,47 @@
 
                         <tbody>
                             <tr>
-                                <td>1</td>
+                                <td>0</td>
                                 <td>TBA</td>
                                 <td>0</td>
                                 <td>0</td>
                                 <td>❌</td>
+                                <td>---------------------TBA------------------</td>
+                            </tr>
+
+                            <tr>
+                                <td>1</td>
+                                <td>TBA</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>---------------------TBA------------------</td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>TBA</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>---------------------TBA------------------</td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>TBA</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>---------------------TBA------------------</td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>TBA</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
                                 <td>---------------------TBA------------------</td>
                             </tr>
 
@@ -601,43 +686,7 @@
                                 <td>TBA</td>
                                 <td>0</td>
                                 <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>10</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>15</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>20</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>25</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
+                                <td>✅</td>
                                 <td>---------------------TBA------------------</td>
                             </tr>
                         </tbody>
@@ -664,9 +713,10 @@
                     
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Katana</div>
 							<div class="WeaponDamageType">Slashing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">24</div>
 							<div class="WeaponSpeed">+15</div>
@@ -689,7 +739,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">90 - 140</div>
 							<div class="Weapon1Damage">104 - 161</div>
 							<div class="Weapon2Damage">120 - 185</div>
@@ -702,9 +752,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Claymore</div>
 							<div class="WeaponDamageType">Slashing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">24</div>
 							<div class="WeaponSpeed">+0</div>
@@ -727,7 +778,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">110 - 150</div>
 							<div class="Weapon1Damage">127 - 173</div>
 							<div class="Weapon2Damage">146 - 199</div>
@@ -740,9 +791,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Battle Axe</div>
 							<div class="WeaponDamageType">Slashing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">26</div>
 							<div class="WeaponSpeed">-15</div>
@@ -765,7 +817,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">130 - 150</div>
 							<div class="Weapon1Damage">150 - 173</div>
 							<div class="Weapon2Damage">173 - 199</div>
@@ -778,9 +830,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Spear</div>
 							<div class="WeaponDamageType">Piercing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">24</div>
 							<div class="WeaponSpeed">+0</div>
@@ -803,7 +856,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">100 - 170</div>
 							<div class="Weapon1Damage">115 - 196</div>
 							<div class="Weapon2Damage">132 - 225</div>
@@ -816,9 +869,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Lucerne</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">28</div>
 							<div class="WeaponSpeed">-30</div>
@@ -841,7 +895,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">150 - 190</div>
 							<div class="Weapon1Damage">173 - 219</div>
 							<div class="Weapon2Damage">199 - 252</div>
@@ -875,57 +929,57 @@
 
                         <tbody>
                             <tr>
-                                <td>1</td>
-                                <td>TBA</td>
                                 <td>0</td>
+                                <td>Cleave</td>
+                                <td>3</td>
                                 <td>0</td>
                                 <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>By using all your AP, You may make a wide sweeping attack. Hitting the Center, left, and right spaces of the direction of your attack.</td>
+                            </tr>
+
+                            <tr>
+                                <td>1</td>
+                                <td>SecondWind</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Whenever you miss with a Twohanded attack, or kill a creature, you regain 4 AP</td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>ExtendedReach</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>You may now attack 2 spaces in any direction instead of just 1.</td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>HeavyCommitment</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Your Twohanded attacks gain +25 to hit.</td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>AreaDenial</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>If there is an ally within one space of you, Hostiles gain -10 to their hit chance towards those allies.</td>
                             </tr>
 
                             <tr>
                                 <td>5</td>
-                                <td>TBA</td>
+                                <td>ShieldBreaker</td>
                                 <td>0</td>
                                 <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>10</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>15</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>20</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>25</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>✅</td>
+                                <td>Whenever you would get a critical hit against a target using a shield, The shield is destroyed.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -950,9 +1004,10 @@
                     
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Quillon Dagger</div>
 							<div class="WeaponDamageType">Slashing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">8</div>
 							<div class="WeaponSpeed">+15</div>
@@ -975,7 +1030,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">15 - 50</div>
 							<div class="Weapon1Damage">17 - 58</div>
 							<div class="Weapon2Damage">20 - 67</div>
@@ -988,9 +1043,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Rondel Dagger</div>
 							<div class="WeaponDamageType">Piercing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">8</div>
 							<div class="WeaponSpeed">+15</div>
@@ -1013,7 +1069,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">25 - 45</div>
 							<div class="Weapon1Damage">29 - 52</div>
 							<div class="Weapon2Damage">33 - 60</div>
@@ -1026,9 +1082,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Hatchet</div>
 							<div class="WeaponDamageType">Slashing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">10</div>
 							<div class="WeaponSpeed">+5</div>
@@ -1051,7 +1108,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">30 - 40</div>
 							<div class="Weapon1Damage">35 - 46</div>
 							<div class="Weapon2Damage">40 - 53</div>
@@ -1064,9 +1121,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Cudgel</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">12</div>
 							<div class="WeaponSpeed">-10</div>
@@ -1089,7 +1147,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">40 - 60</div>
 							<div class="Weapon1Damage">46 - 69</div>
 							<div class="Weapon2Damage">53 - 79</div>
@@ -1114,63 +1172,69 @@
                                 <th>Mana Cost</th>
                                 <th>AP Cost</th>
                                 <th>Passive</th>
-                                <th>Description</th>
+                                <th>Main Hand Ability</th>
+								<th>Offhand Ability</th>
                             </tr>
                         </thead>
 
                         <tbody>
                             <tr>
-                                <td>1</td>
-                                <td>TBA</td>
                                 <td>0</td>
+                                <td>HitAndRun</td>
+                                <td>3</td>
                                 <td>0</td>
                                 <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>You dash in a direction of your chosing. Every hostile on the adjacent spaces next to your path is hit by a basic attack. You travel until you reach the edge of the map, or run into a target.</td>
+                            </tr>
+
+                            <tr>
+                                <td>1</td>
+                                <td>CloakAndDagger</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>When using a side arm primarily, Your chance to be targeted is decreased by 25%</td>
+								<td>When using a side arm secondarily, Your Crit Chance is increased by 15%</td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>ParryAndRiposte</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Whenever you evade an attack, and your evasion check is at least 25 higher than the targets hit check, you automatically attack and hit the target once.</td>
+								<td>Your Evasion is increased by 15</td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>BuiltImmunity</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>You gain immunity to Poison, and Confusion afflictions.</td>
+								<td>You gain immunity to Bludgeoning and Piercing afflictions.</td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>Opportunist</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Whenever a hostile enters a space adjacent to you, you immediately perform a basic attack against them. This triggers for each adjacent space they enter during movement.</td>
+								<td>Whenever a hostile enters a space adjacent to you, you immediately perform a basic attack against them. This triggers for each adjacent space they enter during movement.</td>
                             </tr>
 
                             <tr>
                                 <td>5</td>
-                                <td>TBA</td>
+                                <td>DeathByAThousandCuts</td>
                                 <td>0</td>
                                 <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>10</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>15</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>20</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>25</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>✅</td>
+                                <td>Whenever you hit a hostile with a side arm. they gain the poison affliction. If the target already has the poison affliction. it triggers again on hit.</td>
+								<td>Whenever you hit a hostile with a side arm, and that hostile isn't suffering from the Bludgeoning affliction: that target loses 3 AP.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -1197,9 +1261,10 @@
                     
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Recurve Bow</div>
 							<div class="WeaponDamageType">Piercing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">2</div>
 							<div class="WeaponSpeed">+0</div>
@@ -1222,7 +1287,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">50 - 80</div>
 							<div class="Weapon1Damage">58 - 92</div>
 							<div class="Weapon2Damage">67 - 106</div>
@@ -1235,9 +1300,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Crossbow</div>
 							<div class="WeaponDamageType">Piercing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">2</div>
 							<div class="WeaponSpeed">+0</div>
@@ -1260,7 +1326,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">50 - 80</div>
 							<div class="Weapon1Damage">58 - 92</div>
 							<div class="Weapon2Damage">67 - 106</div>
@@ -1273,9 +1339,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Sling</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">4</div>
 							<div class="WeaponSpeed">+0</div>
@@ -1298,7 +1365,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">10 - 60</div>
 							<div class="Weapon1Damage">12 - 69</div>
 							<div class="Weapon2Damage">14 - 79</div>
@@ -1311,9 +1378,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Musket</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">2</div>
 							<div class="WeaponSpeed">-30</div>
@@ -1336,7 +1404,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">175 - 250</div>
 							<div class="Weapon1Damage">201 - 288</div>
 							<div class="Weapon2Damage">231 - 331</div>
@@ -1349,9 +1417,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Pistol</div>
 							<div class="WeaponDamageType">Piercing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">2</div>
 							<div class="WeaponSpeed">+10</div>
@@ -1374,7 +1443,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">5 - 10</div>
 							<div class="Weapon1Damage">6 - 12</div>
 							<div class="Weapon2Damage">7 - 14</div>
@@ -1387,9 +1456,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Lever Action Rifle</div>
 							<div class="WeaponDamageType">Piercing</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">6</div>
 							<div class="WeaponSpeed">+0</div>
@@ -1412,7 +1482,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">20 - 30</div>
 							<div class="Weapon1Damage">23 - 35</div>
 							<div class="Weapon2Damage">26 - 40</div>
@@ -1425,9 +1495,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Pump Shotgun</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
+							<div class="WeaponBonus">N/A</div>
 
 							<div class="WeaponAP">6</div>
 							<div class="WeaponSpeed">-15</div>
@@ -1450,7 +1521,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">20 - 40</div>
 							<div class="Weapon1Damage">23 - 46</div>
 							<div class="Weapon2Damage">26 - 53</div>
@@ -1475,63 +1546,70 @@
                                 <th>Mana Cost</th>
                                 <th>AP Cost</th>
                                 <th>Passive</th>
-                                <th>Description</th>
+                                <th>Main Hand Ability</th>
+								<th>Off Hand Ability</th>
                             </tr>
                         </thead>
 
                         <tbody>
                             <tr>
-                                <td>1</td>
-                                <td>TBA</td>
                                 <td>0</td>
+                                <td>PinDown</td>
+                                <td>3</td>
                                 <td>0</td>
                                 <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>You choose one target in range. That target loses the ability to use the !Move action if you hit the target. </td>
+								<td>N/A</td>
+                            </tr>
+
+                            <tr>
+                                <td>1</td>
+                                <td>AimDownSights</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>When using ranged weapons, Your Hit Chance is increased by 10% </td>
+								<td>When using ranged weapons, Your Hit Chance is increased by 10% </td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>Limitless</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Your ranged attacks now travel to the end of the battlefield.</td>
+								<td>Your ranged attacks now travel to the end of the battlefield.</td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>APRounds</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Your ammo now passes through allies and hostiles, For each target it passes through however, the next target hit takes half damage. </td>
+								<td>Your ammo now passes through allies and hostiles, For each target it passes through however, the next target hit takes half damage. </td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>DuckAndCover</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Ranged attacks now deal half damage to you. Doesn't Stack </td>
+								<td>Ranged attacks now deal half damage to you. Doesn't Stack </td>
                             </tr>
 
                             <tr>
                                 <td>5</td>
-                                <td>TBA</td>
+                                <td>Unload</td>
                                 <td>0</td>
                                 <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>10</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>15</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>20</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>25</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>✅</td>
+                                <td>Whenever you make a multiple attack with a ranged weapon, You only make one attack. Damage is combined.<br> When using single fire weapons. Damage is increased by 50%. </td>
+								<td>Whenever you make a multiple attack with a ranged weapon, You only make one attack. Damage is combined.<br> When using single fire weapons. Damage is increased by 50%. </td>
                             </tr>
                         </tbody>
                     </table>
@@ -1556,7 +1634,6 @@
                     
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
 							<div class="WeaponName">Buckler</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
 							<div class="WeaponBonus">+10 Defense</div>
@@ -1582,7 +1659,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">5 - 20</div>
 							<div class="Weapon1Damage">6 - 23</div>
 							<div class="Weapon2Damage">7 - 26</div>
@@ -1595,7 +1672,7 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Heater Shield</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
 							<div class="WeaponBonus">+20 Defense</div>
@@ -1621,7 +1698,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">10 - 20</div>
 							<div class="Weapon1Damage">12 - 23</div>
 							<div class="Weapon2Damage">14 - 26</div>
@@ -1634,7 +1711,7 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Tower Shield</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
 							<div class="WeaponBonus">+30 Defense</div>
@@ -1660,7 +1737,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">15 - 25</div>
 							<div class="Weapon1Damage">17 - 29</div>
 							<div class="Weapon2Damage">20 - 33</div>
@@ -1673,7 +1750,7 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Runeflux</div>
 							<div class="WeaponDamageType">Ether</div>
 							<div class="WeaponBonus">+10 Impedance</div>
@@ -1699,7 +1776,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">5 - 20</div>
 							<div class="Weapon1Damage">6 - 23</div>
 							<div class="Weapon2Damage">7 - 26</div>
@@ -1712,7 +1789,7 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Rune Aegis</div>
 							<div class="WeaponDamageType">Ether</div>
 							<div class="WeaponBonus">+20 Impedance</div>
@@ -1738,7 +1815,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">10 - 20</div>
 							<div class="Weapon1Damage">12 - 23</div>
 							<div class="Weapon2Damage">14 - 26</div>
@@ -1751,7 +1828,7 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Rune Barrier</div>
 							<div class="WeaponDamageType">Ether</div>
 							<div class="WeaponBonus">+30 Impedance</div>
@@ -1777,7 +1854,7 @@
 						</div>
 
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">15 - 25</div>
 							<div class="Weapon1Damage">17 - 29</div>
 							<div class="Weapon2Damage">20 - 33</div>
@@ -1802,63 +1879,70 @@
                                 <th>Mana Cost</th>
                                 <th>AP Cost</th>
                                 <th>Passive</th>
-                                <th>Description</th>
+                                <th>Main Hand Ability</th>
+								<th>Off Hand Ability</th>
                             </tr>
                         </thead>
 
                         <tbody>
                             <tr>
-                                <td>1</td>
-                                <td>TBA</td>
+                                <td>0</td>
+                                <td>TheUsual</td>
                                 <td>0</td>
                                 <td>0</td>
                                 <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>When you attack with your shield, it deals double damage. </td>
+								<td>You may now use the !Taunt action in battle, and taunt 1 hostile, That hostile will only attack you until you either use this ability again, or that hostile exits the battlefield in anyway. </td>
+                            </tr>
+
+                            <tr>
+                                <td>1</td>
+                                <td>Prepared</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Your critical strike chance with shields is increased by 10% </td>
+								<td>your protection checks while weilding a shield is increased by 10% </td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>Bases</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Your critical attacks when using shields now causes the (Confusion) affliction. </td>
+								<td>Whenever you're hit by magic when weilding a steel shield, the damage is reduced by 10%, and vice versa for melee when using a rune shield. </td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>Unburdened</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Mainhand Shields no longer reduce your speed. </td>
+								<td>Offhand Shields no longer reduce your speed. </td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>Plow</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Whenever you attack a hostile and hit with a shield weapon, they are pushed back 1 space of the attackign direction. If they are pushed into another hostile, that hostile also takes the damage. <br> If they are pushed into the edge of the battlefield, they take double damage. </td>
+								<td>You cannot be knocked prone or moved by attacks or effects. </td>
                             </tr>
 
                             <tr>
                                 <td>5</td>
-                                <td>TBA</td>
+                                <td>ShieldMastery</td>
                                 <td>0</td>
                                 <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>10</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>15</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>20</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>25</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>✅</td>
+                                <td>Your shields damage is increased by the amount of Defense or Impedance it grants. </td>
+								<td>Your shield's Defense bonus also applies to your Impedance, and vice versa.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -1882,9 +1966,10 @@
                 <div class = CardContainer>
                     <div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Staff</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">24 AP</div>
 							<div class="WeaponSpeed">-5</div>
 							<div class="WeaponReloadAP">0</div>
@@ -1903,7 +1988,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">140-180</div>
 							<div class="Weapon1Damage">161-207</div>
 							<div class="Weapon2Damage">185-238</div>
@@ -1916,9 +2001,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">WizardsGloves</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">8 AP</div>
 							<div class="WeaponSpeed">+5</div>
 							<div class="WeaponReloadAP">0</div>
@@ -1937,7 +2023,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">40-60</div>
 							<div class="Weapon1Damage">46-69</div>
 							<div class="Weapon2Damage">53-79</div>
@@ -1950,9 +2036,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Wand</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">16 AP</div>
 							<div class="WeaponSpeed">0</div>
 							<div class="WeaponReloadAP">0</div>
@@ -1971,7 +2058,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">90-125</div>
 							<div class="Weapon1Damage">104-144</div>
 							<div class="Weapon2Damage">120-166</div>
@@ -1984,9 +2071,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Crozier</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">24 AP</div>
 							<div class="WeaponSpeed">-5</div>
 							<div class="WeaponReloadAP">0</div>
@@ -2005,7 +2093,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">140-180</div>
 							<div class="Weapon1Damage">161-207</div>
 							<div class="Weapon2Damage">185-238</div>
@@ -2018,9 +2106,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Athame</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">8 AP</div>
 							<div class="WeaponSpeed">+5</div>
 							<div class="WeaponReloadAP">0</div>
@@ -2039,7 +2128,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">40-60</div>
 							<div class="Weapon1Damage">46-69</div>
 							<div class="Weapon2Damage">53-79</div>
@@ -2052,9 +2141,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Censer</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">16 AP</div>
 							<div class="WeaponSpeed">0</div>
 							<div class="WeaponReloadAP">0</div>
@@ -2073,7 +2163,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">90-125</div>
 							<div class="Weapon1Damage">104-144</div>
 							<div class="Weapon2Damage">120-166</div>
@@ -2086,9 +2176,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Scepter</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">24 AP</div>
 							<div class="WeaponSpeed">-5</div>
 							<div class="WeaponReloadAP">0</div>
@@ -2107,7 +2198,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">140-180</div>
 							<div class="Weapon1Damage">161-207</div>
 							<div class="Weapon2Damage">185-238</div>
@@ -2120,9 +2211,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Talisman</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">8 AP</div>
 							<div class="WeaponSpeed">+5</div>
 							<div class="WeaponReloadAP">0</div>
@@ -2141,7 +2233,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">40-60</div>
 							<div class="Weapon1Damage">46-69</div>
 							<div class="Weapon2Damage">53-79</div>
@@ -2154,9 +2246,10 @@
 
 					<div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Grimoire</div>
 							<div class="WeaponDamageType">Ether</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">16 AP</div>
 							<div class="WeaponSpeed">0</div>
 							<div class="WeaponReloadAP">0</div>
@@ -2175,7 +2268,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">90-125</div>
 							<div class="Weapon1Damage">104-144</div>
 							<div class="Weapon2Damage">120-166</div>
@@ -2205,57 +2298,57 @@
 
                         <tbody>
                             <tr>
+                                <td>0</td>
+                                <td>PrecisionBlast</td>
+                                <td>3</td>
+                                <td>0</td>
+                                <td>❌</td>
+                                <td>Instead of firing a 3x3 of mana. You fire a precise bolt at one target. The target must be a space adjacent to you to hit. </td>
+                            </tr>
+
+                            <tr>
                                 <td>1</td>
+                                <td>ManaAbsorption</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>Whenever you kill a creature, you absorb their spirit, and regain 1 mana. </td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
                                 <td>TBA</td>
                                 <td>0</td>
                                 <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>✅</td>
+                               <td> </td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>TBA</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td> </td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>PureEruption</td>
+                                <td>0</td>
+                                <td>0</td>
+                                <td>✅</td>
+                                <td>When attacking normally. Damage is no longer divided among targets. each target takes full damage. Your Precision blast now deals 150% damage. </td>
                             </tr>
 
                             <tr>
                                 <td>5</td>
-                                <td>TBA</td>
+                                <td>FieldDisruption</td>
                                 <td>0</td>
                                 <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>10</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>15</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>20</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
-                            </tr>
-
-                            <tr>
-                                <td>25</td>
-                                <td>TBA</td>
-                                <td>0</td>
-                                <td>0</td>
-                                <td>❌</td>
-                                <td>---------------------TBA------------------</td>
+                                <td>✅</td>
+                                <td>Whenever you cast a magical attack, and it hits a hostile. the space the hostile was standing on becomes an environmental hazard of the type of damage your catalyst deals, which immediantly activates on them. </td>
                             </tr>
                         </tbody>
                     </table>
@@ -2276,9 +2369,10 @@
                 <div class = CardContainer>
                     <div class="WeaponCard" onclick="FlipCard(this)">
 						<div class="CardFront">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="WeaponName">Unarmed</div>
 							<div class="WeaponDamageType">Bludgeoning</div>
+							<div class="WeaponBonus">N/A</div>
 							<div class="WeaponAP">1 AP</div>
 							<div class="WeaponSpeed">+50</div>
 							<div class="WeaponReloadAP">0</div>
@@ -2297,7 +2391,7 @@
 							<div class="WeaponRequirementPSY">0</div>
 						</div>
 						<div class="CardBack" style="display: none;">
-							<div class="WeaponCardBackground"></div>
+							
 							<div class="Weapon0Damage">1</div>
 							<div class="Weapon1Damage">N/A</div>
 							<div class="Weapon2Damage">N/A</div>
@@ -2329,7 +2423,7 @@
 
                         <tbody>
                             <tr>
-                                <td>1</td>
+                                <td>0</td>
                                 <td>Bypass</td>
                                 <td>0</td>
                                 <td>2</td>
@@ -2339,20 +2433,20 @@
                             </tr>
 
                             <tr>
-                                <td>10</td>
+                                <td>2</td>
                                 <td>EmpoweredFist</td>
                                 <td>2</td>
                                 <td>0</td>
-                                <td>❌</td>
+                                <td>✅</td>
                                 <td>After activation, the next unarmed attack that hits deals triple damage. When duel weilding fist weapons, Activation costs is reduced by 1 MP.</td>
 								<td>N/A</td>
                             </tr>
 
                             <tr>
-                                <td>25</td>
+                                <td>5</td>
                                 <td>Blindside</td>
                                 <td>0</td>
-                                <td>15</td>
+                                <td>3</td>
                                 <td>✅</td>
                                 <td>Whenever you miss with an unarmed attack. You gain +2 to your hit chance until you hit a target, which then resets to 0. Stacks</td>
 								<td>Whenever you miss with an unarmed attack. You gain +2 to your hit chance until you hit a target, which then resets to 0. Stacks</td>
