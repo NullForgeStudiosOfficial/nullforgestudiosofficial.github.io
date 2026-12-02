@@ -404,7 +404,7 @@ let VexPersonalInfoBox = document.getElementById("VexPersonalInfoBox");
 let VexDevInfoBox = document.getElementById("VexDevInfoBox");
 let VexInfoBoxBack = document.getElementById("VexInfoBoxBack");
 let VexButtonBoxBack = document.getElementById("VexButtonBoxBack");
-let VexRefButton = document.getElementById("VexRefButton");
+
 
 
 async function VexTurnOffBoxes()
@@ -439,12 +439,6 @@ VexDevButton.addEventListener("click", function()
 {
     VexTurnOffBoxes()
     VexDevInfoBox.style.display = "block";
-});
-
-
-VexRefButton.addEventListener("click", function()
-{
-    window.open("../../UniversalAssets/Vexpfp2.png", "_blank");
 });
 
 

@@ -143,10 +143,10 @@ body
     position:absolute;
     display:block;
 
-    top:5%;
+    top:7%;
     left:30%;
     aspect-ratio: 650/418;
-    width:68.50%;
+    width:69%;
     right:0%;
 
     overflow-y: hidden;
@@ -367,10 +367,10 @@ body
     position:absolute;
     display:block;
 
-    top:5%;
+    top:7%;
     left:0%;
     aspect-ratio: 288/436;
-    width:29.5%;
+    width:29.25%;
     right:0%;
 
     image-rendering: pixelated  ;
