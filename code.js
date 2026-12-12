@@ -442,7 +442,7 @@ GateEntry.addEventListener("click", function()
             break;
 
         case "Icolass":
-            window.open("https://discord.gg/qHRgfVNZpR", "_blank");
+            window.open("https://discord.gg/Meed5hmApM", "_blank");
             break;
 
         case "Vidulyn":
