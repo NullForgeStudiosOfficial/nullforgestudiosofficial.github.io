@@ -1272,38 +1272,28 @@ body
 
 
 @media (max-width: 1600px) {
-    #EimonTitle
-    {
-        left: 18%;
-    }
-    #ElusiaTitle
-    {
-        left: 25%;
-    }
-    #GrimloweTitle
-    {
-        left: 18%;
-    }
     
-    #SostrumTitle
-    {
-        left:21%;
-    }
-    
+
+   
+
+    #GrimloweTitle,
+    #SostrumTitle,
+    #ElusiaTitle,
+    #EimonTitle,
     #VidulynTitle,
     #YumalonTitle,
     #VoidTitle,
     #IcolassTitle
     {
-        left: 70%;
+        left: 41%;
     }
 
     #RealmWindow
     {
-        width:70%;
+        width:55%;
         aspect-ratio: 1/1;
         top:4%;
-        left:14%;
+        left:20%;
     }
 
     #ExtrasInfoBox
@@ -1341,34 +1331,45 @@ body
     {
         top:45.5%;
     }
+
+    #LeftPillar
+{
+    position: absolute;
+    top: 54%;
+    left: 15%;
+
+}
+
+#RightPillar
+{
+    position: absolute;
+
+
+    top: 54%;
+    left: 85%;
+
+}
+
 }
 
 @media (max-width: 1000px) {
-    #EimonTitle
-    {
-        left: 12%;
-    }
-    #ElusiaTitle
-    {
-        left: 19%;
-    }
-    #GrimloweTitle
-    {
-        left: 12%;
-    }
-    
-    #SostrumTitle
-    {
-        left:15%;
-    }
 
+    #MainBackground
+{
+    left:-25%;
+    top:-50%;
+}
 
+    #GrimloweTitle,
+    #SostrumTitle,
+    #ElusiaTitle,
+    #EimonTitle,
     #VidulynTitle,
     #YumalonTitle,
     #VoidTitle,
     #IcolassTitle
     {
-        left: 76%;
+        left: 41%;
     }
 
     #VoidEyes
@@ -1424,5 +1425,24 @@ body
     {
         top:47%;
     }
+
+    #LeftPillar
+{
+    position: absolute;
+    height:70%;
+    top: 62%;
+    left: 13%;
+
+}
+
+#RightPillar
+{
+    position: absolute;
+
+    height:70%;
+    top: 62%;
+    left: 87%;
+
+}
 
 }
