@@ -251,7 +251,8 @@ body
 
 
 #AuliBioInfoBox,
-#AuliPersonalInfoBox
+#AuliPersonalInfoBox,
+#AuliTwistedFateInfoBox
 {
     position:absolute;
     display:none;
@@ -316,6 +317,13 @@ body
     position:absolute;
     left:4%;
     top:49%;
+}
+
+#AuliTwistedFateButton
+{
+    position: absolute;
+    top:71%;
+    left:4%;
 }
 
 .WideButton
@@ -556,7 +564,7 @@ body
 
     background-image: url("../UniversalAssets/Aulipfp2.png");
     left:20%;
-    top:60%;
+    top:10%;
     width: 65%;
     aspect-ratio: 1/1;
     background-size: 100% 100%;
@@ -635,7 +643,7 @@ body
 #AuliPfp2
 {
 
-    top:70%;
+    top:60%;
 
 }
 
@@ -644,7 +652,7 @@ body
 #Aulipfp2credit
 {
 
-    top:128%;
+    top:105%;
 
 
 
@@ -653,7 +661,7 @@ body
 #AuliBio
 {
     position: absolute;
-    top:130%;
+    top:110%;
 }
 }
 

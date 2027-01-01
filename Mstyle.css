@@ -166,13 +166,15 @@ body
 #YumalonTitle,
 #IcolassTitle,
 #VoidTitle,
-#SanctumTitle
+#SanctumTitle,
+#ExtraTitle,
+#OptionTitle
 {
     display:none;
     position:absolute;
     font-family: Ardron;
-    top:37%;
-    left:31%;
+    top:65%;
+    left:29%;
     width: 44%;
     font-size: clamp(1vw,7vw,10vw);
     text-align: center;
@@ -189,6 +191,39 @@ body
 
 
 
+#LeftPillar
+{
+    position: absolute;
+
+    height: 40%;
+    aspect-ratio: 43/89;
+    top: 2%;
+    left: 23%;
+    transform: translate(-50%, -50%);
+
+    background-image: url("UniversalAssets/GamePiller.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    transform: rotate(90deg);
+}
+
+#RightPillar
+{
+    position: absolute;
+
+    height: 40%;
+    aspect-ratio: 43/89;
+    top: 25%;
+    left: 35%;
+    transform: translate(-50%, -50%);
+
+    background-image: url("UniversalAssets/GamePiller.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    transform: rotate(270deg);
+}
+
 
 
 
@@ -202,9 +237,9 @@ body
     position: relative;
 
     height:45%;
-    aspect-ratio: 80 / 69;
+    aspect-ratio: 1/1;
 
-    top: 50%;
+    top: 75%;
     left: 50%;
     transform: translate(-50%, -50%);
 
@@ -240,10 +275,11 @@ body
 {
     position:absolute;
     display:flex;
-    width:9%;
+    width:28%;
 
-    top:53.35%;
-    left:18.6%;
+    top:22%;
+    left:36%;
+   
     
 
 }
@@ -253,10 +289,10 @@ body
     position:absolute;
     display:flex;
     
-    width:9%;
+    width:28%;
 
-    top:53.35%;
-    left:72.25%;
+    top:22%;
+    left:36%;
 
 }
 
@@ -266,10 +302,10 @@ body
     position:absolute;
     display:flex;
     
-    width:9%;
+    width:28%;
 
-    top:65%;
-    left:18.6%;
+    top:37.5%;
+    left:36%;
 
 }
 
@@ -279,10 +315,10 @@ body
     position:absolute;
     display:flex;
 
-    width:9%;
+    width:28%;
 
-    top:65%;
-    left:72.25%;
+    top:37.5%;
+    left:36%;
     
 
 }
@@ -292,9 +328,9 @@ body
 {
     position:absolute;
     display:flex;
-    top:76.75%;
-    left:18.6%;
-    width:9%;
+    top:53.5%;
+    left:36%;
+    width:28%;
 
     
 
@@ -306,42 +342,51 @@ body
     position:absolute;
     display:flex;
 
-    width:9%;
-
-    top:76.75%;
-    left:72.25%;
+    top:53.5%;
+    left:36%;
+    width:28%;
 
 }
+
 
 
 #DoorIcolass
 {
     position:absolute;
-    display:none;
+    display:flex;
     
-    width:9%;
+    width:28%;
 
-    top:76.75%;
-    left:-25.0%;
+    top:53.5%;
+    left:110%;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.05s ease-in-out;
 
 }
 
 #IcolassVines
 {
     position:absolute;
-    display:none;
+    display:flex;
 
     aspect-ratio: 1/1;
     
-    width:35%;
+    width:50%;
 
     background-color: transparent;
     background-image: url("UniversalAssets/Icolassvines.png");
     background-size: 100% 100%;
     background-repeat: no-repeat;
 
-    top:60.0%;
-    left:-16.2%;
+    top:47.0%;
+    left:63.0%;
+
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.5s ease-in-out;
+
+    z-index: 1;
 
 }
 
@@ -350,12 +395,13 @@ body
 {
     position:absolute;
     display:flex;
-    
-    
-    width:9%;
-
-    top:88.25%;
-    left:45.25%;
+    top:11%;
+    left:40%;
+    width:60%;
+    color:transparent;
+    background: transparent;
+    border: none;
+    padding: 0;
 
 }
 
@@ -363,9 +409,13 @@ body
 {
    position:absolute;
     display:flex;
-    top:1.25%;
-    left:45.90%;
-    width:8%;
+    top:11%;
+    left:40%;
+    width:60%;
+    color:transparent;
+    background: transparent;
+    border: none;
+    padding: 0;
 
 }
 
@@ -378,7 +428,8 @@ body
 .YumalonButton,
 .IcolassButton,
 .VoidButton,
-.SanctumButton
+.SanctumButton,
+.OrangeButton
 {
     display:flex;
     position: relative;
@@ -392,6 +443,50 @@ body
     filter: brightness(50%);
 }
 
+#Cog
+{
+    position:absolute;
+    display:flex;
+
+    aspect-ratio: 1/1;
+    
+    width:60%;
+
+    background-color: transparent;
+    background-image: url("UniversalAssets/Cog.PNG");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    top:20%;
+    left:20%;
+
+    z-index: 1;
+
+}
+
+#DoorExtra
+{
+    position:absolute;
+    display:flex;
+    top:69%;
+    left:36%;
+    width:28%;
+
+    
+
+}
+
+
+#DoorOptions
+{
+    position:absolute;
+    display:flex;
+
+    top:69%;
+    left:36%;
+    width:28%;
+
+}
 
 
 
@@ -411,8 +506,8 @@ body
     position: absolute;
     width: 70%;
     aspect-ratio: 1024/1024;
-    top: 50%;
-    left: 50%;
+    top: 15%;
+    left: 15%;
     transform: translate(-50%, -50%);
     background-repeat: repeat;
     background-size: 100% 100%;
@@ -422,36 +517,43 @@ body
 #IcolassSigil
 {
     background-image: url("UniversalAssets/Iccolas.png");
+     transform: rotate(270deg);
 }
 
 #EimonSigil
 {
     background-image: url("UniversalAssets/Eimon.png");
+     transform: rotate(270deg);
 }
 
 #ElusiaSigil
 {
     background-image: url("UniversalAssets/Elusia.png");
+     transform: rotate(90deg);
 }
 
 #GrimloweSigil
 {
     background-image: url("UniversalAssets/Grimlowe.png");
+     transform: rotate(270deg);
 }
 
 #SostrumSigil
 {
     background-image: url("UniversalAssets/Sostrum.png");
+     transform: rotate(90deg);
 }
 
 #VidulynSigil
 {
     background-image: url("UniversalAssets/Vidulyn.png");
+     transform: rotate(270deg);
 }
 
 #YumalonSigil
 {
     background-image: url("UniversalAssets/Yumalon.png");
+     transform: rotate(90deg);
 }
 
 #VoidSigil
@@ -469,6 +571,7 @@ body
 #MimicClosed
 {
     background-image: url("UniversalAssets/MimicClosed.png");
+    transform: rotate(270deg);
 }
 
 
@@ -522,16 +625,21 @@ body
     background-image: url("UniversalAssets/VoidButtonBackground.png");
 }
 
+.OrangeButton
+{
+    background-image: url("UniversalAssets/NoneButtonBackground.png");
+}
+
 #DoorClosedOpen
 {
     image-rendering: pixelated;
     position: absolute;
 
-    height: var(--door-width);
-    aspect-ratio: 64 / 64;
+    height: 65%;
+    aspect-ratio: 34 / 59;
 
-    top: 45.10%;
-    left: 48.50%;
+    top: 43%;
+    left: 49.5%;
     transform: translate(-50%, -50%);
 
     background-image: url("UniversalAssets/MainDoorClosed.png");
@@ -544,10 +652,10 @@ body
 {
     image-rendering: pixelated;
     position: absolute;
-    width:130%;
-    height:60%;
-    top:24%;
-    left:-15%;
+    width:110%;
+    height:50%;
+    top:50%;
+    left:-6%;
     pointer-events: none;
 
     -webkit-mask-image: url("UniversalAssets/MainMenuDoorOpenMASK.png");
@@ -1187,7 +1295,7 @@ body
     aspect-ratio: 200/40;
     width:37%;
     top:78%;
-    left:34%;
+    left:31%;
     pointer-events: auto;
     z-index: 1;
 }
@@ -1260,8 +1368,8 @@ body
     display:none;
     position:absolute;
     font-family: Ardron;
-    top:40%;
-    left:31%;
+    top:65%;
+    left:29%;
     width: 44%;
     font-size: clamp(1vw,4vw,10vw);
     text-align: center;
@@ -1339,6 +1447,25 @@ body
     top:-25%;
 
 }
+
+
+
+#LeftPillar
+{
+
+    top: 5%;
+    left: 19%;
+
+}
+
+#RightPillar
+{
+    position: absolute;
+    top: 28%;
+    left:46%;
+
+}
+
 
 
 }

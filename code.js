@@ -87,6 +87,7 @@ async function Start()
     ButtonBackgrounds.push(...document.querySelectorAll(".YumalonButton"));
     ButtonBackgrounds.push(...document.querySelectorAll(".IcolassButton"));
     ButtonBackgrounds.push(...document.querySelectorAll(".SanctumButton"));
+    ButtonBackgrounds.push(...document.querySelectorAll(".OrangeButton"));
 
     BlinkEyes()
 
