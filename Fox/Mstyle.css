@@ -262,7 +262,8 @@ body
 
 
 #FoxBioInfoBox,
-#FoxPersonalInfoBox
+#FoxPersonalInfoBox,
+#FoxLoneWolfInfoBox
 {
     position:absolute;
     display:none;
@@ -293,7 +294,7 @@ body
 {
     position:absolute;
     left:0%;
-    top:180%;
+    top:160%;
     width:99%;
     padding-left: 10px;
 }
@@ -338,6 +339,13 @@ body
     position:absolute;
     left:4%;
     top:49%;
+}
+
+#FoxLoneWolfButton
+{
+    position: absolute;
+    top:70%;
+    left:4%;
 }
 
 .WideButton
@@ -532,20 +540,19 @@ body
     font-size: clamp(0.5vw,4vw,20vw);
 }
 
-
-#Bakugo
+.FoxProfileAnswer2
 {
-    position:relative;
-
-    background-image: url("../UniversalAssets/bakugo.png");
-
-    width: 75%;
-    left:15%;
-    top:2%;
-    margin-bottom: 6%;
-    aspect-ratio: 512/512;
-    background-size: 100% 100%;
-    
+    font-family: Dancing;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: left;
+    position: relative;
+    align-items: center;
+    white-space:pre-line;
+    padding-bottom: 30px;
+    width:90%;
+    left:4%;
+    font-size: clamp(0.5vw,4vw,5vw);
 }
 
 #FoxPfp1
@@ -605,9 +612,9 @@ body
 
     background-image: url("../UniversalAssets/Foxpfp3.png");
 
-    width: 60%;
-    left:22%;
-    top:110%;
+    width: 100%;
+    left:0%;
+    top:100%;
     aspect-ratio: 512/512;
     background-size: 100% 100%;
 
@@ -616,7 +623,7 @@ body
 #Foxpfp3credit
 {
     position:absolute;
-    top:153%;
+    top:160%;
     left:50%;
     width: 200%;
 
@@ -651,7 +658,70 @@ body
 #FoxBio
 {
     position: absolute;
-    top:160%;
+    top:150%;
+}
+
+#Scanlines
+{
+    display: block;
+    position: absolute;
+
+    top:0%;
+    left:0%;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("../UniversalAssets/ScanLinesDark.png");
+    background-repeat: repeat;
+    background-size: 1px 6px;
+    pointer-events: none;
+
+    z-index: 100;
+    opacity: 0.0;
+
+}
+
+#Phospher
+{
+    display: block;
+    position: absolute;
+
+    top:0%;
+    left:0%;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("../UniversalAssets/Phospher.png");
+    background-repeat: repeat;
+    background-size: 3px 6px;
+    pointer-events: none;
+
+    z-index: 99;
+    opacity: 0.0;
+
+    
+}
+
+#MoonMoon
+{
+    position:absolute;
+    background-image: url("../UniversalAssets/MoonMoon.png");
+    left:57%;
+    top:45%;
+    width: 40%;
+    aspect-ratio: 1536/1024;
+    background-size: 100% 100%;
+}
+
+#Wolf
+{
+    position:absolute;
+    background-image: url("../UniversalAssets/Wolf.png");
+    left:58%;
+    top:130%;
+    width: 40%;
+    aspect-ratio: 1254/1254;
+    background-size: 100% 100%;
 }
 
 @media (min-aspect-ratio: 9/17) and (max-aspect-ratio: 9/16)
@@ -699,13 +769,30 @@ body
 
 #Foxpfp3credit
 {
-    top:175%;
+    top:195%;
 }
 
-#FoxBio
+#FoxBioInfo
 {
     position: absolute;
-    top:180%;
+    top:200%;
 }
+
+#MoonMoon
+{
+    left:57%;
+    top:55%;
+    width: 40%;
+}
+
+#Wolf
+{
+    left:58%;
+    top:165%;
+    width: 40%;
+
+}
+
+
 }
 

@@ -98,6 +98,7 @@ function Update(CurrentTime)
     ScrollBackground();
     ScrollButtonBackgrounds();
     ScrollBoxBackgrounds();
+    ScrollLines()
 
     if (TransitionRunning)
     {
@@ -405,6 +406,7 @@ async function AuliTurnOffBoxes()
 {
     AuliBioInfoBox.style.display = "none";
     AuliPersonalInfoBox.style.display = "none";
+    AuliTwistedFateInfoBox.style.display = "none";
 }
 
 AuliExitButton.addEventListener("click", function()
@@ -434,6 +436,16 @@ AuliTwistedFateButton.addEventListener("click", function()
     AuliTwistedFateInfoBox.style.display = "block";
 });
 
+
+let Scanlines = document.getElementById("Scanlines") 
+let ScanlinesScrollAmount = 0
+
+function ScrollLines()
+{
+    ScanlinesScrollAmount += 0.1;
+
+    Scanlines.style.backgroundPositionY = ScanlinesScrollAmount + "px";
+}
 
 
 

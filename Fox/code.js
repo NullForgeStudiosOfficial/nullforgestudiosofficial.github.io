@@ -98,6 +98,7 @@ function Update(CurrentTime)
     ScrollBackground();
     ScrollButtonBackgrounds();
     ScrollBoxBackgrounds();
+    ScrollLines()
 
     if (TransitionRunning)
     {
@@ -334,7 +335,14 @@ function UpdateSiteTransition()
     }
 }
 
+let Scanlines = document.getElementById("Scanlines") 
+let ScanlinesScrollAmount = 0
+function ScrollLines()
+{
+    ScanlinesScrollAmount += 0.1;
 
+    Scanlines.style.backgroundPositionY = ScanlinesScrollAmount + "px";
+}
 
 //  --------------------------------- Fox Page
 async function BlinkEyes()
@@ -392,18 +400,21 @@ let FoxPage = document.getElementById("FoxPage");
 let FoxExitButton = document.getElementById("FoxExitButton");
 let FoxBioButton = document.getElementById("FoxBioButton");
 let FoxPersonalButton = document.getElementById("FoxPersonalButton");
+let FoxLoneWolfButton = document.getElementById("FoxLoneWolfButton");
 let FoxInfoBox = document.getElementById("FoxInfoBox");
 let FoxBioInfoBox = document.getElementById("FoxBioInfoBox");
 let FoxPersonalInfoBox = document.getElementById("FoxPersonalInfoBox");
+let FoxLoneWolfInfoBox = document.getElementById("FoxLoneWolfInfoBox");
 let FoxInfoBoxBack = document.getElementById("FoxInfoBoxBack");
 let FoxButtonBoxBack = document.getElementById("FoxButtonBoxBack");
-let FoxRefButton = document.getElementById("FoxRefButton");
+
 
 
 async function FoxTurnOffBoxes()
 {
     FoxBioInfoBox.style.display = "none";
     FoxPersonalInfoBox.style.display = "none";
+    FoxLoneWolfInfoBox.style.display = "none";
 }
 
 FoxExitButton.addEventListener("click", function()
@@ -427,12 +438,12 @@ FoxPersonalButton.addEventListener("click", function()
     FoxPersonalInfoBox.style.display = "block";
 });
 
-
-
-FoxRefButton.addEventListener("click", function()
+FoxLoneWolfButton.addEventListener("click", function()
 {
-    window.open("../../UniversalAssets/Foxpfp3.png", "_blank");
+    FoxTurnOffBoxes()
+    FoxLoneWolfInfoBox.style.display = "block";
 });
+
 
 
 async function LoadEverything()

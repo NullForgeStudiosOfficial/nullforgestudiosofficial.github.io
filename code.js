@@ -28,6 +28,7 @@ let StartTransitionX = 0;
 let PreviousPage = null
 let NextPage = null
 
+
 //--------- Add These
 
 function Sleep(ms)
@@ -90,6 +91,7 @@ async function Start()
     ButtonBackgrounds.push(...document.querySelectorAll(".OrangeButton"));
 
     BlinkEyes()
+    
 
     LastTime = performance.now();
     requestAnimationFrame(Update);
@@ -107,6 +109,7 @@ function Update(CurrentTime)
     VoidSpin()
     ScrollButtonBackgrounds();
     RotateDoorRealm();
+    //ScrollLines()
     
 
     if (TransitionRunning)
@@ -434,6 +437,14 @@ function VoidSpin()
 
 }
 
+let Scanlines = document.getElementById("Scanlines") 
+let ScanlinesScrollAmount = 0
+function ScrollLines()
+{
+    ScanlinesScrollAmount += 0.1;
+
+    Scanlines.style.backgroundPositionY = ScanlinesScrollAmount + "px";
+}
 
 let DoorPage = document.getElementById("DoorPage");
 

@@ -1312,6 +1312,46 @@ body
 }
 
 
+#Scanlines
+{
+    display: block;
+    position: absolute;
+
+    top:0%;
+    left:0%;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("UniversalAssets/ScanLinesDark.png");
+    background-repeat: repeat;
+    background-size: 1px 6px;
+    pointer-events: none;
+
+    z-index: 100;
+    opacity: 0.10;
+
+}
+
+#Phospher
+{
+    display: block;
+    position: absolute;
+
+    top:0%;
+    left:0%;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("UniversalAssets/Phospher.png");
+    background-repeat: repeat;
+    background-size: 3px 6px;
+    pointer-events: none;
+
+    z-index: 99;
+    opacity: 0.30;
+
+    
+}
 
 
 @media (min-aspect-ratio: 9/17) and (max-aspect-ratio: 9/16)
