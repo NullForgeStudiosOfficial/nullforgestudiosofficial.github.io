@@ -372,9 +372,9 @@ body
     position:absolute;
 
     background-image: url("../UniversalAssets/Puppfp2.png");
-    right:5%;
-    top:7%;
-    width: 21%;
+    right:0%;
+    top:-8%;
+    width: 30%;
     aspect-ratio: 1/1;
     background-size: 100% 100%;
 }
@@ -382,7 +382,7 @@ body
 #Puppfp2credit
 {
     position:absolute;
-    top:53.5%;
+    top:45.5%;
     left:85.5%;
 
     width: 25%;

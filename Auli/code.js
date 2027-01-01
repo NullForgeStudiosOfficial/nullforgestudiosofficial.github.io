@@ -392,12 +392,13 @@ let AuliPage = document.getElementById("AuliPage");
 let AuliExitButton = document.getElementById("AuliExitButton");
 let AuliBioButton = document.getElementById("AuliBioButton");
 let AuliPersonalButton = document.getElementById("AuliPersonalButton");
+let AuliTwistedFateButton = document.getElementById("AuliTwistedFateButton");
 let AuliInfoBox = document.getElementById("AuliInfoBox");
 let AuliBioInfoBox = document.getElementById("AuliBioInfoBox");
 let AuliPersonalInfoBox = document.getElementById("AuliPersonalInfoBox");
+let AuliTwistedFateInfoBox = document.getElementById("AuliTwistedFateInfoBox");
 let AuliInfoBoxBack = document.getElementById("AuliInfoBoxBack");
 let AuliButtonBoxBack = document.getElementById("AuliButtonBoxBack");
-let AuliRefButton = document.getElementById("AuliRefButton");
 
 
 async function AuliTurnOffBoxes()
@@ -427,10 +428,13 @@ AuliPersonalButton.addEventListener("click", function()
     AuliPersonalInfoBox.style.display = "block";
 });
 
-AuliRefButton.addEventListener("click", function()
+AuliTwistedFateButton.addEventListener("click", function()
 {
-    window.open("../../UniversalAssets/Aulipfp2.png", "_blank");
+    AuliTurnOffBoxes()
+    AuliTwistedFateInfoBox.style.display = "block";
 });
+
+
 
 
 async function LoadEverything()

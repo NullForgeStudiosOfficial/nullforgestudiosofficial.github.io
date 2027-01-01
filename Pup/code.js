@@ -420,7 +420,6 @@ let PupBioInfoBox = document.getElementById("PupBioInfoBox");
 let PupPersonalInfoBox = document.getElementById("PupPersonalInfoBox");
 let PupEDHHDInfoBox = document.getElementById("PupEDHHDInfoBox");
 let PupEDHHDButton = document.getElementById("PupEDHHDButton");
-let PupRefButton = document.getElementById("PupRefButton");
 
 let PupInfoBoxBack = document.getElementById("PupInfoBoxBack");
 let PupButtonBoxBack = document.getElementById("PupButtonBoxBack");
@@ -594,10 +593,6 @@ PupEDHHDButton.addEventListener("click", function()
 });
 
 
-PupRefButton.addEventListener("click", function()
-{
-    window.open("../../UniversalAssets/Puppfp2.png", "_blank");
-});
 
 
 function CleanUpLevel()

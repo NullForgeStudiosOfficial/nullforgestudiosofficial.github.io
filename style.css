@@ -150,7 +150,10 @@ body
 #VidulynTitle,
 #YumalonTitle,
 #IcolassTitle,
-#SanctumTitle
+#SanctumTitle,
+#VoidTitle,
+#ExtraTitle,
+#OptionTitle
 {
     display:none;
     position:absolute;
@@ -158,22 +161,11 @@ body
     width: 19%;
     font-size: clamp(1vw,2.5vw,3vw);
     top:38%;
-    left:42%;
+    left:40.5%;
     text-align: center;
 }
 
 
-#VoidTitle
-{
-    display:none;
-    position:absolute;
-    font-family: Ardron;
-    width: 19%;
-    font-size: clamp(1vw,2.5vw,3vw);
-    top:500%;
-    left:0%;
-    text-align: center;
-}
 
 
 #YumalonTitle
@@ -182,15 +174,45 @@ body
 }
 
 
+#LeftPillar
+{
+    position: absolute;
+
+    height: 85%;
+    aspect-ratio: 43/89;
+    top: 54%;
+    left: 22%;
+    transform: translate(-50%, -50%);
+
+    background-image: url("UniversalAssets/GamePiller.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+#RightPillar
+{
+    position: absolute;
+
+    height: 85%;
+    aspect-ratio: 43/89;
+    top: 54%;
+    left: 78%;
+    transform: translate(-50%, -50%);
+
+    background-image: url("UniversalAssets/GamePiller.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
 
 
 #DoorFrame
 {
     image-rendering: pixelated;
-    position: relative;
+    position: absolute;
 
     height: var(--door-width);
-    aspect-ratio: 80 / 69;
+    aspect-ratio: 1/1;
 
     top: 54%;
     left: 50%;
@@ -228,9 +250,10 @@ body
 {
     position:absolute;
     display:flex;
-    top:41.75%;
-    left:18.75%;
-    width:9%;
+    width:28%;
+
+    top:22%;
+    left:36%;
     
 
 }
@@ -240,10 +263,10 @@ body
     position:absolute;
     display:flex;
     
-    width:9%;
+    width:28%;
 
-    top:41.75%;
-    left:72.25%;
+    top:22%;
+    left:36%;
 
 }
 
@@ -253,10 +276,10 @@ body
     position:absolute;
     display:flex;
     
-    width:9%;
+    width:28%;
 
-    top:53.25%;
-    left:18.6%;
+    top:37.5%;
+    left:36%;
 
 }
 
@@ -266,10 +289,11 @@ body
     position:absolute;
     display:flex;
 
-    width:9%;
+    width:28%;
 
-    top:53.25%;
-    left:72.25%;
+    top:37.5%;
+    left:36%;
+    
 
 }
 
@@ -278,12 +302,11 @@ body
 {
     position:absolute;
     display:flex;
-    top:41.75%;
-    left:72.25%;
-    width:9%;
+    top:53.5%;
+    left:36%;
+    width:28%;
 
-    top:65%;
-    left:18.6%;
+    
 
 }
 
@@ -293,21 +316,51 @@ body
     position:absolute;
     display:flex;
 
-    width:9%;
-
-    top:65%;
-    left:72.25%;
+    top:53.5%;
+    left:36%;
+    width:28%;
 
 }
+
 
 
 #DoorIcolass
 {
     position:absolute;
     display:flex;
-    top:76.75%;
-    left:18.6%;
-    width:9%;
+    
+    width:28%;
+
+    top:53.5%;
+    left:100%;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.05s ease-in-out;
+
+}
+
+#IcolassVines
+{
+    position:absolute;
+    display:flex;
+
+    aspect-ratio: 1/1;
+    
+    width:35%;
+
+    background-color: transparent;
+    background-image: url("UniversalAssets/Icolassvines.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    top:51.0%;
+    left:64.0%;
+
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.5s ease-in-out;
+
+    z-index: 1;
 
 }
 
@@ -316,10 +369,13 @@ body
 {
     position:absolute;
     display:flex;
-    top:76.75%;
-    left:72.25%;
-    
-    width:9%;
+    top:11%;
+    left:20%;
+    width:60%;
+    color:transparent;
+    background: transparent;
+    border: none;
+    padding: 0;
 
 }
 
@@ -327,11 +383,70 @@ body
 {
    position:absolute;
     display:flex;
-    top:500%;
-    left:500%;
-    width:9%;
+    top:11%;
+    left:20%;
+    width:60%;
+    color:transparent;
+    background: transparent;
+    border: none;
+    padding: 0;
 
 }
+
+
+
+#DoorExtra
+{
+    position:absolute;
+    display:flex;
+    top:69%;
+    left:36%;
+    width:28%;
+
+    
+
+}
+
+
+#DoorOptions
+{
+    position:absolute;
+    display:flex;
+
+    top:69%;
+    left:36%;
+    width:28%;
+
+}
+
+
+
+#Cog
+{
+    position:absolute;
+    display:flex;
+
+    aspect-ratio: 1/1;
+    
+    width:60%;
+
+    background-color: transparent;
+    background-image: url("UniversalAssets/Cog.PNG");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    top:20%;
+    left:20%;
+
+    z-index: 1;
+
+}
+
+
+
+
+
+
 
 #holdthis
 {
@@ -353,7 +468,8 @@ body
 .YumalonButton,
 .IcolassButton,
 .VoidButton,
-.SanctumButton
+.SanctumButton,
+.OrangeButton
 {
     display:flex;
     position: relative;
@@ -379,7 +495,8 @@ body
 #YumalonSigil,
 #IcolassSigil,
 #VoidSigil,
-#SanctumSigil
+#SanctumSigil,
+#MimicClosed
 {
     image-rendering: pixelated;
     display:flex;
@@ -495,16 +612,21 @@ body
     background-image: url("UniversalAssets/VoidButtonBackground.png");
 }
 
+.OrangeButton
+{
+    background-image: url("UniversalAssets/NoneButtonBackground.png");
+}
+
 #DoorClosedOpen
 {
     image-rendering: pixelated;
     position: absolute;
 
-    height: var(--door-width);
-    aspect-ratio: 64 / 64;
+    height: 66%;
+    aspect-ratio: 34 / 59;
 
-    top: 45.10%;
-    left: 48.50%;
+    top: 43.25%;
+    left: 49.5%;
     transform: translate(-50%, -50%);
 
     background-image: url("UniversalAssets/MainDoorClosed.png");
@@ -516,10 +638,10 @@ body
 {
     image-rendering: pixelated;
     position: absolute;
-    width:50%;
+    width:40%;
     aspect-ratio: 1/1;
-    top:-0%;
-    left:25%;
+    top:8%;
+    left:30%;
 
     -webkit-mask-image: url("UniversalAssets/MainMenuDoorOpenMASK.png");
     mask-image: url("UniversalAssets/MainMenuDoorOpenMASK.png");
@@ -1088,7 +1210,7 @@ body
     aspect-ratio: 200/40;
     width:37%;
     top:78%;
-    left:34%;
+    left:31%;
     pointer-events: auto;
     z-index: 1;
 }

@@ -365,6 +365,9 @@ let DoorVidulyn = document.getElementById("DoorVidulyn");
 let DoorYumalon = document.getElementById("DoorYumalon");
 let DoorIcolass = document.getElementById("DoorIcolass");
 let DoorSanctum = document.getElementById("DoorSanctum");
+let DoorOptions = document.getElementById("DoorOptions");
+let DoorExtra = document.getElementById("DoorExtra");
+let DoorVoid = document.getElementById("DoorVoid");
 let EimonTitle = document.getElementById("EimonTitle")
 let ElusiaTitle = document.getElementById("ElusiaTitle");
 let GrimloweTitle = document.getElementById("GrimloweTitle");
@@ -374,10 +377,15 @@ let YumalonTitle = document.getElementById("YumalonTitle");
 let IcolassTitle = document.getElementById("IcolassTitle");
 let VoidTitle = document.getElementById("VoidTitle");
 let SanctumTitle = document.getElementById("SanctumTitle");
+
+let ExtraTitle = document.getElementById("ExtraTitle");
+let OptionTitle = document.getElementById("OptionTitle");
+
 let WhichRealmSelected = "None"
 let ExtrasPage = document.getElementById("ExtrasPage");
 let ExtrasExitButton = document.getElementById("ExtrasExitButton");
 let GateEntry = document.getElementById("GateEntry");
+let IcolassVines = document.getElementById("IcolassVines");
 
 let VoidEyesImages = [
     'url("../UniversalAssets/VoidEyeFull.png")',
@@ -433,8 +441,16 @@ GateEntry.addEventListener("click", function()
 {
     switch (WhichRealmSelected)
     {
-        case "Sanctum":
+        case "Extra":
             ChangePage(DoorPage, ExtrasPage);
+            break;
+
+         case "Options":
+            //ChangePage(DoorPage, ExtrasPage);
+            break;
+
+        case "Sanctum":
+            //ChangePage(DoorPage, ExtrasPage);
             break;
 
         case "Yumalon":
@@ -446,7 +462,9 @@ GateEntry.addEventListener("click", function()
             break;
 
         case "Vidulyn":
-            window.open("https://github.com/NullForgeStudiosOfficial/WorkLogs", "_blank");
+            WhichTransitionWeUsing = 1
+            ChangeSite()
+            LoadSite("https://nullforgestudiosofficial.github.io/Wiki/")
             break;
 
         case "Eimon":
@@ -462,9 +480,7 @@ GateEntry.addEventListener("click", function()
             break;
 
         case "Sostrum":
-            WhichTransitionWeUsing = 1
-    ChangeSite()
-            LoadSite("Wiki/ArdronUniverse/index.html")
+            
             break;
 
 
@@ -477,8 +493,12 @@ GateEntry.addEventListener("click", function()
 });
 
 
-function DoorTurnOff()
+function DoorTurnOff(Icolass)
 {
+    if (Icolass)
+    {
+        IcolassThings(true)
+    }
     EimonTitle.style.display = "none";
     ElusiaTitle.style.display = "none";
     GrimloweTitle.style.display = "none";
@@ -488,92 +508,134 @@ function DoorTurnOff()
     IcolassTitle.style.display = "none";
     VoidTitle.style.display = "none";
     SanctumTitle.style.display = "none";
-    //MimicClosed.style.backgroundImage = 'url("../UniversalAssets/MimicClosed.png")';
-    DoorClosedOpen.style.backgroundImage = 'url("../UniversalAssets/MainMenuDoorOpen.png")';
+    ExtraTitle.style.display = "none";
+    OptionTitle.style.display = "none";
+    MimicClosed.style.backgroundImage = 'url("../UniversalAssets/MimicClosed.png")';
+    DoorClosedOpen.style.display = "none";
     GateEntry.style.display = "block";
 }
 
 DoorSanctum.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(true);
     WhichRealmSelected = "Sanctum";
     SanctumTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameSanctum.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameSanctum.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/SanctumBack.png")';
     //MimicClosed.style.backgroundImage = 'url("../UniversalAssets/MimicOpen.png")';
 });
 
 DoorYumalon.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(true);
     WhichRealmSelected = "Yumalon";
     YumalonTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameYumalon.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameYumalon.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/YumalonBack.png")';
 });
 
 DoorIcolass.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(false);
     WhichRealmSelected = "Icolass";
     IcolassTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameIcolass.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameIcolass.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/IcolassBack.png")';
 });
 
 DoorVidulyn.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(false);
     WhichRealmSelected = "Vidulyn";
     VidulynTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameVidulyn.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameVidulyn.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/VidulynBack.png")';
+    IcolassThings(false)
 });
 
 DoorVoid.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(true);
     WhichRealmSelected = "Void";
     VoidTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameVoid.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameVoid.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/VoidBack.png")';
 });
 
 DoorEimon.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(true);
     WhichRealmSelected = "Eimon";
     EimonTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameEimon.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameEimon.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/EimonBack.png")';
 });
 
 DoorElusia.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(true);
     WhichRealmSelected = "Elusia";
     ElusiaTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameElusia.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameElusia.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/ElusiaBack.png")';
 });
 
 DoorGrimlowe.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(true);
     WhichRealmSelected = "Grimlowe";
     GrimloweTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameGrimlowe.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameGrimlowe.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/GrimloweBack.png")';
 });
 
 DoorSostrum.addEventListener("click", function()
 {
-    DoorTurnOff();
+    DoorTurnOff(true);
     WhichRealmSelected = "Sostrum";
     SostrumTitle.style.display = "block";
-    DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameSostrum.png")';
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameSostrum.png")';
     DoorRealm.style.backgroundImage = 'url("../UniversalAssets/SostrumBack.png")';
 });
+
+DoorOptions.addEventListener("click", function()
+{
+    DoorTurnOff(true);
+    WhichRealmSelected = "Options";
+    OptionTitle.style.display = "block";
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameSostrum.png")';
+    DoorRealm.style.backgroundImage = 'url("../UniversalAssets/NoneBack.png")';
+});
+
+DoorExtra.addEventListener("click", function()
+{
+    DoorTurnOff(true);
+    WhichRealmSelected = "Extra";
+    ExtraTitle.style.display = "block";
+    //DoorFrame.style.backgroundImage = 'url("../UniversalAssets/MainDoorFrameSostrum.png")';
+    DoorRealm.style.backgroundImage = 'url("../UniversalAssets/NoneBack.png")';
+    MimicClosed.style.backgroundImage = 'url("../UniversalAssets/MimicOpen.png")';
+});
+
+function IcolassThings(HideShow)
+{
+    if (HideShow)
+    {
+        IcolassVines.style.clipPath = "inset(0 100% 0 0)";
+
+        DoorIcolass.style.transitionDelay = "0s";
+        DoorIcolass.style.opacity = "0";
+        DoorIcolass.style.pointerEvents = "none";
+    }
+    else
+    {
+        IcolassVines.style.clipPath = "inset(0 0 0 0)";
+
+        DoorIcolass.style.transitionDelay = "0.5s";
+        DoorIcolass.style.opacity = "1";
+        DoorIcolass.style.pointerEvents = "auto";
+    }
+}
 
 
 

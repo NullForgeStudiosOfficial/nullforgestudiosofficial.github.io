@@ -1,0 +1,123 @@
+@font-face
+{
+    font-family: Ardron;
+    src: url("../UniversalAssets/FontOfArdron.ttf");
+}
+
+*
+{
+    box-sizing: border-box;
+}
+
+#StartupBlack
+{
+    position: fixed;
+    inset: 0;
+    background: black;
+    z-index: 99999;
+    pointer-events: none;
+}
+
+:root
+{
+    --door-width: clamp(10%, 90%, 90%);
+    padding-bottom: 0px;
+    padding-top: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+html,
+body
+{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    font-family:Ardron;
+    color:white;
+    background-color: black;
+    image-rendering: pixelated;
+    margin: 0px;
+
+}
+
+
+#BackgroundContainer
+{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    width:100%;
+    height: 100%;
+    z-index:0;
+}
+
+#TopLeft,
+#TopRight,
+#BottomLeft,
+#BottomRight
+{
+    display:block;
+
+    aspect-ratio: 1/1;
+
+    background-image: url(../UniversalAssets/Gridbackground.png);
+    background-size: 200% 200%;
+    background-repeat: repeat-x repeat-y;
+    background-position: (--var 0px) (--var 0px);
+
+    width:50%;
+    height:50%;
+     
+
+}
+
+#TopLeft
+{
+    position:absolute;
+    top:0px;
+    left:0px;
+}
+
+
+#TopRight
+{
+    position:absolute;
+    top:0px;
+    right:0px;
+}
+
+#BottomLeft
+{
+    position:absolute;
+    bottom:0px;
+    left:0px;
+}
+
+#BottomRight
+{
+    position:absolute;
+    bottom:0px;
+    right:0px;
+}
+
+
+   
+
+
+
+
+
+
+
+
+@media (max-width: 1600px) {
+
+}
+
+@media (max-width: 1000px) {
+
+}
+
+
